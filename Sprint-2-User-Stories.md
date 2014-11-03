@@ -1,4 +1,3 @@
-## Front End
+-As an admin, I want to be able to attach events to a project so I can see all events related to a project.
 -As a user, I want to be able to see a full roster of all users on the site so that I can get contact information and skills of each user.
-
-## Back End
+-As an admin, I want to be able to create skills that can be assigned to users and required for events.
