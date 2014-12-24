@@ -4,3 +4,4 @@ Here are some helpful links for web app deployment:
 
 [Click-to-Deploy MEAN on Google Compute Engine](https://cloud.google.com/solutions/mean/click-to-deploy)
 
+[Deploy MongoDB on AWS EC2](http://docs.mongodb.org/ecosystem/platforms/amazon-ec2/#deploy-mongodb-ec2)
