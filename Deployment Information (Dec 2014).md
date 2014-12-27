@@ -1,11 +1,11 @@
 Here are some helpful links for web app deployment:
 
-## Amazon Web Services
+### Amazon Web Services
 [Deploy MongoDB on AWS EC2](http://docs.mongodb.org/ecosystem/platforms/amazon-ec2/#deploy-mongodb-ec2)
 
 [Creating a Stack on AWS CloudFormation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-create-stack.html)
-
-## Non-AWS
+***
+### Non-AWS
 [Stack Overflow - How to Deploy MEANjs to Production Environment](http://stackoverflow.com/questions/24516497/how-to-deploy-mean-js-node-js-application-to-production-environment)
 
 [Click-to-Deploy MEAN on Google Compute Engine](https://cloud.google.com/solutions/mean/click-to-deploy)
