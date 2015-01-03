@@ -1,6 +1,8 @@
 Here are some helpful links for web app deployment:
 
 ### Amazon Web Services
+[MEAN Stack Install on Amazon EC2](http://www.kodemechanic.com/index.php/2013/12/tutorial-mean-stack-install-on-amazon-ec2/)
+
 [Deploy MongoDB on AWS EC2](http://docs.mongodb.org/ecosystem/platforms/amazon-ec2/#deploy-mongodb-ec2)
 
 [Creating a Stack on AWS CloudFormation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-create-stack.html)
