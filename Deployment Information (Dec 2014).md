@@ -1,6 +1,8 @@
 Here are some helpful links for web app deployment:
 
 ### Amazon Web Services
+[Associate a Domain Name with Your Website](http://docs.aws.amazon.com/gettingstarted/latest/wah-linux/getting-started-configure-route53.html)
+
 [MEAN Stack Install on Amazon EC2](http://www.kodemechanic.com/index.php/2013/12/tutorial-mean-stack-install-on-amazon-ec2/)
 
 [Getting Started on the MEAN Stack (Installation Walk-through)](https://hackhands.com/how-to-get-started-on-the-mean-stack/)
