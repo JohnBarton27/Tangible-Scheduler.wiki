@@ -1,5 +1,7 @@
 Here are some helpful links for web app deployment:
 
+[Protractor Tutorial](http://angular.github.io/protractor/#/)
+
 ### Amazon Web Services
 [Associate a Domain Name with Your Website](http://docs.aws.amazon.com/gettingstarted/latest/wah-linux/getting-started-configure-route53.html)
 
